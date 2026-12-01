@@ -3,10 +3,11 @@ name: Daily Digest
 on:
   # Primary trigger: an external scheduler (cron-job.org) calls workflow_dispatch at 07:30 Toronto.
   # GitHub cron below is only a backup; it is often hours late.
-  schedule:
-    # 07:30 America/Toronto: EDT (UTC-4) and EST (UTC-5); the guard step keeps only the matching one
-    - cron: "30 11 * * *"
-    - cron: "30 12 * * *"
+  # Disabled: this was an example trigger, not meant to run on a real schedule, and was failing on every run.
+  # schedule:
+  #   # 07:30 America/Toronto: EDT (UTC-4) and EST (UTC-5); the guard step keeps only the matching one
+  #   - cron: "30 11 * * *"
+  #   - cron: "30 12 * * *"
   workflow_dispatch:
 
 permissions:
